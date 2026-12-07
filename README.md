@@ -13,6 +13,8 @@ Benchmarked end-to-end on real silicon (**NVIDIA RTX 3050 Laptop GPU, 4 GB VRAM*
 
 ## Architecture
 
+![System Architecture](system_architecture_diagram.png)
+
 ```text
 POST /v1/completions (SSE)
         │
